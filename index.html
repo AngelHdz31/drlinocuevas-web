@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dentista en Jiutepec, Morelos | Dr. Lino Cuevas, endodoncista</title>
+    <meta
+      name="claude:search"
+      content="Página web de un consultorio dental en Jiutepec, Morelos. Muestra los tratamientos en tarjetas con foto, cómo es la primera visita, preguntas frecuentes, galería de Instagram y contacto por WhatsApp o llamada. Estilo elegante en tonos beige, arena y café, con tipografía clásica fina."
+    />
+    <meta
+      name="description"
+      content="Dentista en Jiutepec Centro: endodoncia, limpieza, resinas, ortodoncia, coronas e implantes con el Dr. Lino Cuevas. Abierto de lunes a domingo."
+    />
+    <link rel="canonical" href="https://drlinocuevas.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:url" content="https://drlinocuevas.com/" />
+    <meta property="og:title" content="Dentista en Jiutepec, Morelos | Dr. Lino Cuevas, endodoncista" />
+    <meta property="og:description" content="Conoce los tratamientos y agenda tu cita por WhatsApp." />
+    <meta property="og:image" content="https://drlinocuevas.com/imagenes/inicio-1.webp" />
+    <link rel="icon" type="image/png" href="imagenes/icono.png" />
+    <link rel="apple-touch-icon" href="imagenes/icono.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap"
+    />
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header>
+      <div class="w">
+        <nav id="nav" aria-label="Principal">
+          <a href="#tratamientos">Tratamientos</a><a href="#doctor">El doctor</a><a href="#visita">Primera visita</a
+          ><a href="#contacto">Contacto</a>
+        </nav>
+        <a class="logo" href="#inicio">
+          <picture>
+            <source media="(max-width: 560px)" srcset="imagenes/logo-celular.webp" width="793" height="168" />
+            <img src="imagenes/logo.webp" alt="Dr. Lino Cuevas, Odontología" width="799" height="168" />
+          </picture>
+        </a>
+        <div class="acc">
+          <a class="b o" data-tel href="#contacto">Llamar</a
+          ><a class="b" data-wa="Hola, quisiera agendar una cita." href="#contacto">Agendar cita</a>
+        </div>
+        <button class="b o" id="menu" aria-expanded="false" aria-controls="nav">Menú</button>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="w">
+          <div>
+            <h1>Tu dentista de cabecera en Jiutepec</h1>
+            <p>
+              El Dr. Lino Cuevas es endodoncista. En su consultorio de Jiutepec Centro revisamos tu boca, te explicamos qué encontramos y
+              decides con calma qué tratamiento seguir.
+            </p>
+            <div class="go">
+              <a class="b" data-wa="Hola, quisiera agendar una cita." href="#contacto">Agendar por WhatsApp</a
+              ><a class="l" href="#tratamientos">Ver tratamientos</a>
+            </div>
+          </div>
+          <div class="pic">
+            <img class="tr" src="imagenes/inicio-2.webp" alt="" width="527" height="703" />
+            <img
+              class="fr"
+              src="imagenes/inicio-1.webp"
+              alt="Dentista platicando con una paciente en un consultorio de tonos claros"
+              width="939"
+              height="703"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="srv" id="tratamientos">
+        <div class="w">
+          <h2 class="tl">Tratamientos dentales en Jiutepec</h2>
+          <p>
+            Elige el que te interesa para conocerlo o agendar una valoración. Si no sabes cuál necesitas, empieza por
+            una revisión.
+          </p>
+          <!-- Las tarjetas se llenan desde js/datos.js -->
+          <div class="g" id="lista"></div>
+        </div>
+      </section>
+
+      <section class="doc" id="doctor">
+        <div class="w">
+          <div class="foto" id="foto"><span class="ph">foto lino</span></div>
+          <div>
+            <h2>Primero entender, después tratar</h2>
+            <p>
+              Soy el Dr. Lino Cuevas, endodoncista, y atiendo en Jiutepec, Morelos. Antes de empezar cualquier
+              tratamiento quiero que sepas qué tienes, qué opciones hay y qué pasa si decides esperar.
+            </p>
+            <p>Pregunta todo lo que necesites. Una buena decisión se toma con la información completa.</p>
+            <dl>
+              <div>
+                <dt>Formación</dt>
+                <dd data-c="formacion">Endodoncista</dd>
+              </div>
+              <div>
+                <dt>Cédula profesional</dt>
+                <dd data-c="cedula">[Número de cédula]</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="vis" id="visita">
+        <div class="w">
+          <h2>Cómo es tu primera visita</h2>
+          <ol>
+            <li>
+              <h3>Nos escribes</h3>
+              <p>Cuéntanos qué te molesta o qué quieres mejorar, y acordamos día y hora.</p>
+            </li>
+            <li>
+              <h3>Te revisamos</h3>
+              <p>
+                Platicamos sobre tu salud y revisamos dientes, encías y mordida. Trae tus radiografías, si tienes, y la
+                lista de medicamentos que tomas.
+              </p>
+            </li>
+            <li>
+              <h3>Decides con claridad</h3>
+              <p>Recibes la explicación, las opciones y su presupuesto antes de empezar.</p>
+            </li>
+          </ol>
+          <a class="b" data-wa="Hola, quisiera agendar mi primera visita." href="#contacto">Agendar primera visita</a>
+        </div>
+      </section>
+
+      <section class="faq">
+        <div class="w">
+          <h2>Preguntas frecuentes</h2>
+          <div>
+            <details open>
+              <summary>¿Qué hago si tengo dolor fuerte?</summary>
+              <p>
+                Escríbenos o llama y dinos desde cuándo te duele. Si tienes hinchazón en cara o cuello, fiebre, o
+                dificultad para tragar o respirar, acude de inmediato a urgencias o llama al 911.
+              </p>
+            </details>
+            <details>
+              <summary>¿Cada cuánto debo hacerme una limpieza?</summary>
+              <p>
+                Depende de tus encías, tus hábitos y tu historial. En la revisión el doctor te recomienda un intervalo
+                para tu caso.
+              </p>
+            </details>
+            <details>
+              <summary>¿Cuánto cuesta un tratamiento?</summary>
+              <p>
+                Depende de lo que necesite cada diente, así que el presupuesto se da después de la valoración y antes de
+                empezar.
+              </p>
+            </details>
+            <details>
+              <summary>¿Qué formas de pago aceptan?</summary>
+              <p data-c="pagos">Aceptamos tarjetas, efectivo y transferencia.</p>
+            </details>
+            <details>
+              <summary>¿Dónde está el consultorio?</summary>
+              <p>En Jiutepec Centro, Morelos. La dirección exacta se proporciona al agendar tu cita.</p>
+            </details>
+            <details>
+              <summary>¿Atienden sábados y domingos?</summary>
+              <p data-c="horario">Lunes a viernes de 8:00 a.m. a 6:00 p.m. Sábados y domingos de 8:00 a.m. a 2:00 p.m.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="ig" id="instagram">
+        <div class="w">
+          <div class="ig-t">
+            <div>
+              <h2>Síguenos en Instagram</h2>
+              <p><a data-ig href="#">@</a></p>
+            </div>
+            <a class="b o" data-ig-b href="#">Ver perfil</a>
+          </div>
+          <!-- Las publicaciones se agregan en js/datos.js -->
+          <div class="ig-g" id="publicaciones"></div>
+        </div>
+      </section>
+
+      <section class="con" id="contacto">
+        <div class="w">
+          <div>
+            <h2>Agenda tu cita en Jiutepec</h2>
+            <p>
+              Escríbenos por WhatsApp con tu nombre y el motivo de tu visita. El doctor te atenderá en cuanto pueda.
+            </p>
+            <div class="go">
+              <a class="b" data-wa="Hola, quisiera agendar una cita." href="#datos">WhatsApp</a
+              ><a class="b o" data-tel href="#datos">Llamar</a
+              ><a
+                class="l"
+                href="https://www.google.com/maps/search/?api=1&query=Jiutepec%20Centro%2C%20Morelos"
+                target="_blank"
+                rel="noopener"
+                >Ver la zona en el mapa</a
+              >
+            </div>
+          </div>
+          <dl class="ta" id="datos">
+            <div>
+              <dt>Dirección</dt>
+              <dd><span data-c="direccion">Jiutepec Centro, Morelos</span><br /><span data-c="notaDireccion"></span></dd>
+            </div>
+            <div>
+              <dt>Teléfono y WhatsApp</dt>
+              <dd data-c="telefono">777 360 0691</dd>
+            </div>
+            <div>
+              <dt>Horario</dt>
+              <dd data-c="horario">Lunes a viernes de 8:00 a.m. a 6:00 p.m. Sábados y domingos de 8:00 a.m. a 2:00 p.m.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="w">
+        <ul class="pie" aria-label="Tratamientos">
+          <li><a href="endodoncia-jiutepec.html">Endodoncia en Jiutepec</a></li>
+          <li><a href="limpieza-dental-jiutepec.html">Limpieza dental en Jiutepec</a></li>
+          <li><a href="resinas-dentales-jiutepec.html">Resinas dentales en Jiutepec</a></li>
+          <li><a href="blanqueamiento-dental-jiutepec.html">Blanqueamiento dental en Jiutepec</a></li>
+          <li><a href="ortodoncia-jiutepec.html">Ortodoncia en Jiutepec</a></li>
+          <li><a href="coronas-dentales-jiutepec.html">Coronas dentales en Jiutepec</a></li>
+          <li><a href="implantes-dentales-jiutepec.html">Implantes dentales en Jiutepec</a></li>
+          <li><a href="muelas-del-juicio-jiutepec.html">Muelas del juicio en Jiutepec</a></li>
+        </ul>
+        <a class="logo" href="#inicio"><img src="imagenes/logo-claro.webp" alt="Dr. Lino Cuevas, Odontología" width="520" height="395" /></a><span>Endodoncista en Jiutepec, Morelos</span
+        ><a data-ig href="#">@</a><span>Cédula profesional: <span data-c="cedula">[Número de cédula]</span></span>
+      </div>
+    </footer>
+    <div class="bar">
+      <a class="b o" data-tel href="#contacto">Llamar</a
+      ><a class="b" data-wa="Hola, quisiera agendar una cita." href="#contacto">WhatsApp</a>
+    </div>
+    <dialog id="dlg" aria-labelledby="dt">
+      <h2 id="dt"></h2>
+      <div id="dx"></div>
+      <div class="go">
+        <a class="b" id="dw" href="#contacto">Agendar valoración</a><button class="b o" id="dc">Cerrar</button>
+      </div>
+    </dialog>
+
+    <script src="js/datos.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
